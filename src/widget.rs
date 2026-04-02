@@ -65,6 +65,7 @@ impl StatefulWidget for FlapBoard<'_> {
     type State = FlapBoardState;
 
     fn render(self, area: Rect, buf: &mut Buffer, state: &mut FlapBoardState) {
+        let area = area.intersection(*buf.area());
         fill_background(buf, area, self.theme.board_style());
 
         let inner = render_block(self.block, area, buf);

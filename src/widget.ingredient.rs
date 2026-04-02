@@ -440,6 +440,15 @@ impl DeparturesBoard {
     fn render(&mut self, area: Rect, buf: &mut Buffer) {
         self.tick_and_maybe_cycle();
 
+        let area = area.intersection(*buf.area());
+
+        let min_w = (TIME_COLS + DEST_COLS + FLIGHT_COLS + GATE_COLS + STATUS_COLS) as u16 * CELL_W
+            + 4 * SECTION_GAP;
+
+        if area.width < min_w {
+            return;
+        }
+
         let (x_start, y_start) = board_origin(area);
         let header_style = Style::new().fg(HEADER_FG).add_modifier(Modifier::BOLD);
         let remarks_x = self.render_sections(buf, x_start, y_start, header_style);
