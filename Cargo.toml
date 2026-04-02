@@ -1,0 +1,27 @@
+[package]
+name = "tui-splitflap"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A Ratatui widget for rendering retro split-flap display boards"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/jharsono/tui-splitflap"
+keywords = ["ratatui", "tui", "widget", "animation", "splitflap"]
+categories = ["visualization"]
+exclude = ["docs/"]
+
+[dependencies]
+ratatui = "0.30"
+thiserror = "2"
+tui-pantry = { version = "0.3", optional = true }
+
+[dev-dependencies]
+crossterm = "0.29"
+tui-pantry = "0.3"
+
+[features]
+pantry = ["dep:tui-pantry"]
+
+[[example]]
+name = "widget_preview"
+required-features = ["pantry"]

@@ -1,0 +1,2 @@
+[alias]
+pantry = "run --example widget_preview --features pantry"

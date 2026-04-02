@@ -1,0 +1,6 @@
+[config]
+theme = "dark"
+
+[ingredients]
+source = "tui_splitflap"
+modules = ["widget"]
