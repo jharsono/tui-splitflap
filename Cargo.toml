@@ -8,7 +8,7 @@ license = "MIT OR Apache-2.0"
 repository = "https://github.com/jharsono/tui-splitflap"
 keywords = ["ratatui", "tui", "widget", "animation", "splitflap"]
 categories = ["visualization"]
-exclude = ["docs/"]
+exclude = ["assets/", "docs/"]
 
 [dependencies]
 ratatui = "0.30"
