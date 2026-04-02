@@ -10,7 +10,7 @@ A [Ratatui](https://ratatui.rs) widget for rendering retro split-flap display bo
 
 Animated character tiles that cycle through an ordered character set, just like the mechanical departure boards at airports and train stations.
 
-<!-- ![demo](https://raw.githubusercontent.com/jharsono/tui-splitflap/main/assets/demo.gif) -->
+![demo](https://raw.githubusercontent.com/jharsono/tui-splitflap/main/assets/demo.gif)
 
 ## Features
 
